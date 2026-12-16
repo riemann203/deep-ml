@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:40:10.987Z",
+  "generated_at": "2026-12-16T14:04:56.404Z",
   "items": {
     "lab:18": {
       "kind": "lab",
@@ -1170,6 +1170,19 @@
       "last_pushed_at": "2026-12-16T13:40:09.928Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:60": {
+      "kind": "problem",
+      "id": "60",
+      "title": "Implement TF-IDF (Term Frequency-Inverse Document Frequency)",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/60",
+      "path": "problems/0060-implement-tf-idf-term-frequency-inverse-document-frequency",
+      "first_solved_at": "2026-12-16T14:04:54.786Z",
+      "last_pushed_at": "2026-12-16T14:04:54.786Z",
+      "language": "python",
+      "lines": 35
     }
   }
 }
