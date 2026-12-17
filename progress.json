@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:25:01.857Z",
+  "generated_at": "2026-12-17T07:41:13.822Z",
   "items": {
     "lab:18": {
       "kind": "lab",
@@ -1209,6 +1209,19 @@
       "last_pushed_at": "2026-12-17T06:25:01.468Z",
       "language": "python",
       "lines": 2
+    },
+    "problem:191": {
+      "kind": "problem",
+      "id": "191",
+      "title": "PCA Color Augmentation",
+      "difficulty": "hard",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/191",
+      "path": "problems/0191-pca-color-augmentation",
+      "first_solved_at": "2026-12-17T07:41:13.374Z",
+      "last_pushed_at": "2026-12-17T07:41:13.374Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
