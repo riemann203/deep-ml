@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:19:28.075Z",
+  "generated_at": "2026-12-17T08:28:25.796Z",
   "items": {
     "lab:18": {
       "kind": "lab",
@@ -1232,9 +1232,9 @@
       "url": "https://www.deep-ml.com/problems/354",
       "path": "problems/0354-handle-missing-data-with-imputation",
       "first_solved_at": "2026-12-17T08:19:27.412Z",
-      "last_pushed_at": "2026-12-17T08:19:27.412Z",
+      "last_pushed_at": "2026-12-17T08:28:25.354Z",
       "language": "python",
-      "lines": 32
+      "lines": 37
     }
   }
 }
